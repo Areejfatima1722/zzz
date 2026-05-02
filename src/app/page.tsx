@@ -20,7 +20,7 @@ export default function Page(){
         <h1>Jobs</h1>
         <div className="flex gap-6">
           {["home","jobs","companies","about","contact"].map(p=>(
-            <button key={p} onClick={()=>setPage(p)}>{p}</button>
+            <button key={p} onClick={()=>setPage(p as PageType)}>{p}</button>
           ))}
         </div>
       </nav>
